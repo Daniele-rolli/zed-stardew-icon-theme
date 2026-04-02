@@ -1,0 +1,12 @@
+id = "stardew-valley-icons"
+name = "Stardew Valley Icons"
+description = "Stardew Valley-themed file icons for Zed. Includes Spring, Autumn, and Winter seasonal variants."
+version = "0.1.0"
+schema_version = 1
+authors = ["Ported from vscode-stardew-icon-theme"]
+repository = ""
+icon_themes = [
+  "icon_themes/stardew.json",
+  "icon_themes/stardew-autumn.json",
+  "icon_themes/stardew-winter.json",
+]
